@@ -8,5 +8,3 @@
 ### Dev by WorkBuddy 一句话开发，无任何调整
 [对话过程](https://www.workbuddy.link/p/CvMX1erOh4qH2SjvcLpFdM?shareId=fe5fd908-9c3a-43bf-9880-c946df1570e5&ext2=browser_ico)
 
-[<img src="workbuddy.jpg">](https://www.workbuddy.link/p/CvMX1erOh4qH2SjvcLpFdM?shareId=fe5fd908-9c3a-43bf-9880-c946df1570e5&ext2=browser_ico)
-
