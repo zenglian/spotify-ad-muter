@@ -1,0 +1,5 @@
+pystray>=0.19
+pillow>=10.0
+pycaw>=20230407
+psutil>=5.9
+requests>=2.31

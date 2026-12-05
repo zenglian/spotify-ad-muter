@@ -1,0 +1,16 @@
+{
+  "mode": "auto",
+  "enabled": true,
+  "poll_interval": 1.0,
+  "api_poll_interval": 2.0,
+  "client_id": "",
+  "redirect_uri": "http://127.0.0.1:8888/callback",
+  "refresh_token": "",
+  "single_phrase_as_ad": true,
+  "ad_keywords": [
+    "advertisement",
+    "spotify ad",
+    "广告"
+  ],
+  "stuck_mute_timeout": 180
+}
